@@ -1,0 +1,6 @@
+rules:
+  - id: python-review-dynamic-evaluation
+    languages: [python]
+    message: Review whether dynamic evaluation is required and where the input originates.
+    severity: WARNING
+    pattern: eval(...)

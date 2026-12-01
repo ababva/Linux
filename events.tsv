@@ -1,0 +1,9 @@
+UTC	Агент	Статус	Подробности
+2026-12-01 06:54:09	review	waiting	
+2026-12-01 06:54:09	scan	waiting	
+2026-12-01 06:54:09	clone	waiting	
+2026-12-01 06:54:09	clone	running	
+2026-12-01 06:54:09	clone	done	/home/administrator/practice9/evidence/snapshot
+2026-12-01 06:54:09	scan	running	
+2026-12-01 06:54:09	scan	failed	RuntimeError: Semgrep отсутствует в PATH
+2026-12-01 06:54:09	review	skipped	
